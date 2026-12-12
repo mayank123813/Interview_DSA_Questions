@@ -26,3 +26,6 @@ public class productofarrayexceptitself {
         }
     }
 }
+/*
+consider prefix and suffix and then multiply
+ */
